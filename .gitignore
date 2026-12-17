@@ -41,7 +41,8 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 
-# Docs
-/docs
+# Docs (README screenshots in docs/ui are tracked)
+/docs/*
+!/docs/ui
 # brainstorm companion sessions
 .superpowers/
